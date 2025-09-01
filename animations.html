@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <style>
+        .animation{
+            background-color:rgba(255, 166, 0, 0.725);
+            height: 400px;
+            width: 700px;
+            border-radius: 0%;
+        }
+        .orange{
+            background-color: orange;
+            height: 200px;
+            width: 200px;
+            border-radius: 60%;
+            margin-left: 20%;
+            margin-top:10%;
+            position: fixed;
+            z-index: 1000;
+        }
+        .yellow{
+            background-color: yellow;
+            height: 220px;
+            width: 220px;
+            border-radius: 60%;
+            position: absolute;
+            margin-left: 21%;
+            margin-top: 11%;
+            animation-name: anim;
+            animation-duration: 2s;
+            animation-delay: 1ms;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in-out;
+            animation-direction: alternate-reverse;
+
+     }
+        @keyframes anim{
+            0%{
+                left: 100px;
+                top: 160px;
+            }
+            25%{
+                left: 214px;
+                top: 148px;
+            }
+            100%{
+                left: 200px;
+                top: 155px;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+   <div class="animation">
+    <div class="orange">
+
+    </div>
+    <div class="yellow">
+
+    </div>
+   </div>
+</body>
+</html>
